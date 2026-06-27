@@ -1,0 +1,193 @@
+// SwiftSwing Design Tokens
+// Import this in any component that needs consistent styling
+
+export const colors = {
+  courtGreen: "#2D7A3A",
+  deepForest: "#1C3A25",
+  skyBlue: "#1A6FA8",
+  neonLime: "#238611",
+  charcoal: "#1C1C1C",
+  white: "#ffffff",
+  offWhite: "#f0f9f2",
+  cardBg: "#ffffff",
+  borderLight: "#e8f5e9",
+  textMuted: "#888888",
+  textSub: "#555555",
+  danger: "#e53935",
+  purple: "#7B3FA0",
+};
+
+export const fonts = {
+  display: "Georgia, 'Times New Roman', serif",
+  body: "'Inter', system-ui, sans-serif",
+};
+
+export const shadows = {
+  card: "0 4px 24px rgba(0,0,0,0.08)",
+  cardHover: "0 8px 36px rgba(0,0,0,0.13)",
+  nav: "0 2px 20px rgba(0,0,0,0.3)",
+  modal: "0 20px 60px rgba(0,0,0,0.25)",
+};
+
+export const radius = {
+  sm: "8px",
+  md: "12px",
+  lg: "16px",
+  xl: "20px",
+  pill: "30px",
+  circle: "50%",
+};
+
+// Reusable style objects
+export const s = {
+  card: {
+    background: colors.cardBg,
+    borderRadius: radius.lg,
+    boxShadow: shadows.card,
+    padding: "28px",
+    border: `1px solid ${colors.borderLight}`,
+  },
+  sectionTitle: {
+    fontSize: "clamp(28px, 4vw, 48px)",
+    fontWeight: 900,
+    fontFamily: fonts.display,
+    color: colors.deepForest,
+    margin: "0 0 10px",
+    lineHeight: 1.1,
+  },
+  sectionSub: {
+    color: colors.textSub,
+    fontSize: "16px",
+    marginBottom: "48px",
+    lineHeight: 1.7,
+    margin: "0 0 48px",
+  },
+  // ── INPUT FIX: explicit dark text color, white background ──
+  input: {
+    width: "100%",
+    padding: "11px 14px",
+    borderRadius: radius.sm,
+    border: "1.5px solid #d0d0d0",
+    fontSize: "14px",
+    outline: "none",
+    boxSizing: "border-box",
+    fontFamily: fonts.body,
+    transition: "border 0.2s, box-shadow 0.2s",
+    background: "#ffffff",
+    color: "#1C1C1C",          // ← explicit dark text
+    WebkitTextFillColor: "#1C1C1C", // ← fixes Chrome autofill override
+  },
+  textarea: {
+    width: "100%",
+    padding: "11px 14px",
+    borderRadius: radius.sm,
+    border: "1.5px solid #d0d0d0",
+    fontSize: "14px",
+    outline: "none",
+    boxSizing: "border-box",
+    fontFamily: fonts.body,
+    minHeight: "110px",
+    resize: "vertical",
+    background: "#ffffff",
+    color: "#1C1C1C",          // ← explicit dark text
+    WebkitTextFillColor: "#1C1C1C",
+  },
+  btnPrimary: {
+    background: colors.neonLime,
+    color: colors.deepForest,
+    padding: "14px 32px",
+    borderRadius: radius.pill,
+    border: "none",
+    fontSize: "16px",
+    fontWeight: 700,
+    cursor: "pointer",
+    transition: "all 0.2s",
+    letterSpacing: "0.5px",
+    fontFamily: fonts.body,
+  },
+  btnGreen: {
+    background: colors.courtGreen,
+    color: colors.white,
+    padding: "10px 24px",
+    borderRadius: radius.sm,
+    border: "none",
+    fontSize: "14px",
+    fontWeight: 700,
+    cursor: "pointer",
+    transition: "all 0.2s",
+    fontFamily: fonts.body,
+  },
+  btnBlue: {
+    background: colors.skyBlue,
+    color: colors.white,
+    padding: "10px 24px",
+    borderRadius: radius.sm,
+    border: "none",
+    fontSize: "14px",
+    fontWeight: 700,
+    cursor: "pointer",
+    fontFamily: fonts.body,
+  },
+  btnOutline: {
+    background: "transparent",
+    color: colors.white,
+    padding: "14px 32px",
+    borderRadius: radius.pill,
+    border: "2px solid rgba(255,255,255,0.5)",
+    fontSize: "16px",
+    fontWeight: 600,
+    cursor: "pointer",
+    transition: "all 0.2s",
+    fontFamily: fonts.body,
+  },
+  btnDanger: {
+    background: colors.danger,
+    color: colors.white,
+    padding: "8px 16px",
+    borderRadius: "8px",
+    border: "none",
+    fontSize: "13px",
+    cursor: "pointer",
+    fontFamily: fonts.body,
+  },
+  btnSmallOutline: {
+    padding: "6px 14px",
+    borderRadius: "8px",
+    border: `1.5px solid ${colors.courtGreen}`,
+    background: "transparent",
+    color: colors.courtGreen,
+    fontSize: "12px",
+    fontWeight: 700,
+    cursor: "pointer",
+    fontFamily: fonts.body,
+  },
+  grid3: {
+    display: "grid",
+    gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))",
+    gap: "24px",
+  },
+  grid4: {
+    display: "grid",
+    gridTemplateColumns: "repeat(auto-fit, minmax(220px, 1fr))",
+    gap: "20px",
+  },
+  badge: (color) => ({
+    background: color + "22",
+    color,
+    padding: "4px 12px",
+    borderRadius: "20px",
+    fontSize: "12px",
+    fontWeight: 700,
+    display: "inline-block",
+    letterSpacing: "0.3px",
+  }),
+  tag: {
+    background: colors.offWhite,
+    color: colors.courtGreen,
+    padding: "4px 10px",
+    borderRadius: "12px",
+    fontSize: "12px",
+    fontWeight: 600,
+    display: "inline-block",
+  },
+};
